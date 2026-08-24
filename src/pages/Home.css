@@ -1,0 +1,129 @@
+.home-page {
+  min-height: 100vh;
+  background-color: #fff5f8;
+}
+
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.home-hero {
+  text-align: center;
+  padding: 110px 20px 130px;
+}
+
+.home-hero h1 {
+  font-size: 56px;
+  margin: 0 auto 25px;
+  color: #111;
+  max-width: 1000px;
+  line-height: 1.15;
+}
+
+.home-hero p {
+  font-size: 20px;
+  color: #666;
+  margin-bottom: 35px;
+}
+
+.home-hero button {
+  padding: 14px 35px;
+  border: none;
+  border-radius: 9px;
+  background-color: #e91e63;
+  color: white;
+  font-size: 17px;
+  cursor: pointer;
+}
+
+
+/* =========================
+   CATEGORY SECTION
+========================= */
+
+.home-categories {
+  text-align: center;
+  padding: 20px 50px 100px;
+}
+
+.home-categories h2 {
+  font-size: 36px;
+  margin-bottom: 55px;
+  color: #111;
+}
+
+
+/* Category Cards */
+
+.category-container {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  flex-wrap: wrap;
+}
+
+.category-card {
+  width: 190px;
+  padding: 35px 20px;
+  background-color: white;
+  border-radius: 15px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+
+  /* No animation */
+  cursor: default;
+}
+
+.category-card span {
+  font-size: 55px;
+  display: block;
+  margin-bottom: 18px;
+}
+
+.category-card h3 {
+  font-size: 20px;
+  color: #222;
+  margin: 0;
+}
+/* =========================
+   HOME FOOTER
+========================= */
+
+.home-footer {
+  background-color: #eeeeee;
+  margin-top: 80px;
+  padding: 50px 80px 20px;
+  color: #555;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 50px;
+}
+
+.footer-section h3 {
+  color: #444;
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+.footer-section p {
+  margin: 10px 0;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.footer-section p:hover {
+  color: #ed1b63;
+}
+
+.footer-bottom {
+  grid-column: 1 / -1;
+  border-top: 1px solid #ccc;
+  padding-top: 20px;
+  text-align: center;
+}
+
+.footer-bottom p {
+  margin: 0;
+  font-size: 14px;
+  color: #777;
+}
